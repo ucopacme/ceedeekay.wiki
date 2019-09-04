@@ -1,3 +1,16 @@
+# Table of Contents
+1. ![Preface](CDK-notes.md#preface)
+2. ![Terminology](CDK-notes.md#terminology)
+3. ![General Info](CDK-notes.md#general-info)
+4. ![Installing AWS CDK](CDK-notes.md#installing-aws-cdk)
+5. ![High Level Workflow to Create an App](CDK-notes.md#high-level-workflow)
+6. ![App LifeCycle](CDK-notes.md#app-life-cycle)
+7. ![Creating a Python CDK App](CDK-notes.md#creating-python-cdk-app)
+8. ![Appendix A](CDK-notes.md#appendix-a)
+9. ![Appendix B: Python alternatives and pip](CDK-notes.md#appendix-b)
+10. ![Troubleshooting](CDK-notes.md#troubleshoot)
+11. ![Usefull Links](CDK-notes.md#links)
+
 Preface
 =======
 
@@ -18,7 +31,7 @@ contstructs that eventually contain resources.
 >
 > Table 1 – Sample stack using 2 resources (SQS queue and SNS topic)
 >
-> ![](media/image1.png){width="5.166666666666667in" height="4.3125in"}
+![Sample Stack](media/CDK/SampleStack.png)
 
 ***Construct***: represents a reusable cloud component. Constructs are
 the *basic building blocks* of AWS CDK applicaions. A construct
