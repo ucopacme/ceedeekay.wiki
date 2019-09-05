@@ -161,7 +161,7 @@ MyStack(app, "hello-cdk-2", env={'region': 'us-west-2'})
 >
 app.synth()
 
-<a href="#toc">top</a>
+# <a href="#toc">top</a>
 
 General Info
 ============
