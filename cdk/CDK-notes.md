@@ -260,39 +260,54 @@ Creating a Python CDK App
 
 1. Make a root directory for your project and change directory to it.
 ```
-    mkdir &lt;proj-name&gt
-    cd  &lt;proj-name&gt
+    mkdir <proj-name>
+    cd  <proj-name>
 ```
-2. Use the cdk init command to create a language-specific project. In general,
-the init command uses a template that creates class and files based on your project
+2. Use the *cdk init* command to create a language-specific project. In general,
+the init command uses a template that creates classes and files based on your project's
 name.
-
--   cdk init &lt;app-name&gt; --language python \[template\]
-
+```
+    cdk init <app-name> --language python [template]
+```
     -   Two apps are available to you for use: *sample-app* and *app*
     -   Default template is *app*
 
 The initialization process produces a number of artifacts:
--   A *cdk.json* file that contains the correct configuration for the progreamming
-language you specifiy. This json file tells the CDK Toolkit how to execute your app,
-and it contains the following:
+-   A *cdk.json* file in the project root directory that contains the correct configuration
+for the programming language you specifiy. This json file tells the CDK Toolkit how to execute
+your app, and it contains the following:
+```
+    {
 
-> {
->
-> "app": "python3 app.py"
->
-> }
+     "app": "python3 app.py"
 
--   A virtual environment within the project (.env under app root)
--   A stack for your app
--   A construct for your app
-3. Activate the virtualenv - make sure you're in the project root directory
--    source .env/bin/activate 
-4. Install the required dependencies for Python
--    pip install -r requirements.txt
-5. Synthesize the Cloudformation templates
--    cdk synth
-
+    }
+```
+-   An *app.py* Python file that instantiates the desired stack(s).
+-   A *README.md* file in the project root directory that contains some of the same information
+that is outlined in this document.
+-   A *requirements.txt* file in the project root directory that outlines Python dependencies.
+-   A *setup.py* file in the project root directory that configures a sample CDK application by 
+creating a directory called *hello* under the project root directory. The newly created directory
+contains:
+    -   A Python stack class for your app (hello_stack.py) - this is where you code your application
+    -   A Python construct for your app
+-   A virtual environment within the project directory (look for .env directory under the project root directory)
+-   A tests directory that contains some priliminary unit testing scripts
+    -   Note that you can rename the hello directory and its contants to reflect your desired application name.
+Just be sure to change the *name* variable in the setup.py file to reflect the name you have given your app.
+3. Activate the virtualenv by issuing the following command - make sure you're in the project root directory
+```
+    source .env/bin/activate 
+```
+4. Install the required Python packages by issuing the following command.
+```
+    pip install -r requirements.txt
+```
+5. Synthesize (generate) the Cloudformation templates for the CDK app by issuing the following command.
+```
+    cdk synth
+```
 
 To help better understand the concepts described above, use the [CDK
 Python Workshop](https://cdkworkshop.com/30-python.html).
