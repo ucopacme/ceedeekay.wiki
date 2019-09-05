@@ -312,11 +312,11 @@ Just be sure to change the *name* variable in the setup.py file to reflect the n
 ```
 -   To see a list of available cdk commands issue the following in the Cloud9 terminal:
 ```
--    cdk --help
+    cdk --help
 ```
 -   To get help on any specific cdk command issue the following in the Cloud9 terminal:
 ```
--    cdk <command> --help (example: cdk list --help)
+    cdk <command> --help (example: cdk list --help)
 ```
 
 To help better understand the concepts described above, use the [CDK
