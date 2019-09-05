@@ -246,7 +246,7 @@ High-Level Workflow to Create an App
 
 5.  Deploy the app (*cdk deploy*)
 
-<a href="#app-life-cycle">App LifeCycle</a>
+<a href="CDK-notes.md#app-life-cycle">App LifeCycle</a>
 App Lifecycle
 =============
 
