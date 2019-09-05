@@ -30,8 +30,7 @@ contstructs that eventually contain resources.
 > Python example:
 >
 > Table 1 – Sample stack using 2 resources (SQS queue and SNS topic)
->
-![Sample Stack](media/CDK/SampleStack.png)
+> ![Sample Stack](images/CDK/SampleStack.png)
 
 ***Construct***: represents a reusable cloud component. Constructs are
 the *basic building blocks* of AWS CDK applicaions. A construct
@@ -64,8 +63,8 @@ There are two different levles of constructs:
 > Python example:
 >
 > Table 2 – Sample construct
->
-> ![](media/image2.png){width="5.520833333333333in" height="3.21875in"}
+> ![Sample Construct](images/CDK/SampleConstruct.png)
+
 
 ***Composition (an OOP concept that allows you to reuse code without
 modeling an is-a association as you do by using inheritance)***: Key
@@ -102,8 +101,8 @@ base class.
 
 Table - Sample app
 
-> ![](media/image3.png){width="4.104166666666667in"
-> height="1.8958333333333333in"}
+> ![Sample App](images/CDK/SampleApp.png)
+
 
 General Info
 ============
@@ -194,7 +193,7 @@ Workflow to Create an App
 App Lifecycle
 =============
 
-![](media/image4.png){width="6.5in" height="1.8145833333333334in"}
+![App Life Cycle](images/CDK/AppLifeCycle.png)
 
 Use the cdk init command to create a language-specific project. It
 creates a cdk.json file that contains the correct configuration for the
