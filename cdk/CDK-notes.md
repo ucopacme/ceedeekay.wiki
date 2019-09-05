@@ -29,7 +29,7 @@ contstructs that eventually contain resources.
 
 > Python example:
 > Table 1 – Sample stack using 2 resources (SQS queue and SNS topic)
-```
+>
 from aws_cdk import (
      aws_iam as iam,
      aws_sqs as sqs,
@@ -59,7 +59,6 @@ class MyStack(core.Stack):
         hello = HelloConstruct(self, "MyHelloConstruct", num_buckets=4)
         user = iam.User(self, "MyUser")
         hello.grant_read(user)
->
 
 ***Construct***: represents a reusable cloud component. Constructs are
 the *basic building blocks* of AWS CDK applicaions. A construct
@@ -79,19 +78,18 @@ There are two different levles of constructs:
     details and provides convenience methods. Example: *s3.Bucket*
     class.
 
-> The AWS Construct Library includes even higher-level constructs that
-> are called *patterns*. These constructs are designed to help you
-> complete common tasks in AWS, often involving multiple kinds of
-> resources. Example:
-> [aws-ecs-patterns.LoadBalancedFargateService](https://docs.aws.amazon.com/cdk/api/latest/python/aws_cdk.aws_ecs_patterns/LoadBalancedFargateService.html).
->
-> [AWS Construct
-> Library](https://docs.aws.amazon.com/cdk/api/latest/docs/aws-construct-library.html)
-> includes constructs that represent all the resources available on AWS.
->
+The AWS Construct Library includes even higher-level constructs that
+are called *patterns*. These constructs are designed to help you
+complete common tasks in AWS, often involving multiple kinds of
+resources. Example:
+[aws-ecs-patterns.LoadBalancedFargateService](https://docs.aws.amazon.com/cdk/api/latest/python/aws_cdk.aws_ecs_patterns/LoadBalancedFargateService.html).
+[AWS Construct
+ Library](https://docs.aws.amazon.com/cdk/api/latest/docs/aws-construct-library.html)
+ includes constructs that represent all the resources available on AWS.
+
 > Python example:
 > Table 2 – Sample construct
-```
+>
 from aws_cdk import (
     aws_iam as iam,
     aws_s3 as s3,
@@ -114,7 +112,7 @@ class HelloConstruct(core.Construct):
     def grant_read(self, principal: iam.IPrincipal):
         for b in self.buckets:
             b.grant_read(principal, "*")
-```
+            
 ***Composition (an OOP concept that allows you to reuse code without
 modeling an is-a association as you do by using inheritance)***: Key
 pattern for defining higher-level abstractions through constructs. A
@@ -148,7 +146,7 @@ base class.
 
 > Python example:
 > Table - Sample app
-```
+>
 #!/usr/bin/env python3
 >
 from aws_cdk import core
@@ -161,7 +159,6 @@ MyStack(app, "hello-cdk-1", env={'region': 'us-east-2'})
 MyStack(app, "hello-cdk-2", env={'region': 'us-west-2'})
 >
 app.synth()
-```
 
 General Info
 ============
@@ -235,7 +232,7 @@ In Cloud9 terminal, follow the steps below:
 >
 > pip install --upgrade aws-cdk.core
 
-Workflow to Create an App
+High-Level Workflow to Create an App
 =========================
 
 1.  Create the app directory in Cloud9
@@ -254,23 +251,34 @@ App Lifecycle
 
 ![App Life Cycle](images/AppLifeCycle.png)
 
-Use the cdk init command to create a language-specific project. It
-creates a cdk.json file that contains the correct configuration for the
-programming language you specify. In general, the *cdk init* command
-uses a template that creates classes and files based on your project
+Creating a Python CDK App
+=========================
+
+1. Make a root directory for your project and change directory to it.
+2. Use the cdk init command to create a language-specific project. In general,
+the init command uses a template that creates class and files based on your project
 name.
 
 -   cdk init &lt;app-name&gt; --language python \[template\]
 
-    -   Note default template is *app*
+    -   Two apps are available to you for use: *sample-app* and *app*
+    -   Default template is *app*
 
-The above command creates a cdk.json file that contains the following:
+The initialization process produces a number of artifacts:
+- A *cdk.json* file that contains the correct configuration for the progreamming
+language you specifiy. This json file tells the CDK Toolkit how to execute your app,
+and it contains the following:
 
 > {
 >
 > "app": "python3 app.py"
 >
 > }
+
+- A virtual environment within the project (.env under app root)
+- A stack for your app
+- A construct for your app
+ 
 
 To help better understand the concepts described above, use the [CDK
 Python Workshop](https://cdkworkshop.com/30-python.html).
@@ -283,7 +291,7 @@ below in C9 terminal:
 
 vi .bashrc and add the following line at the end:
 
-alias python='/usr/bin/python3.6'
+- alias python='/usr/bin/python3.6'
 
 Then source the file: . \~/.bashrc
 
