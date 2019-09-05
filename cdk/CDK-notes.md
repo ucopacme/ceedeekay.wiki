@@ -290,8 +290,10 @@ that is outlined in this document.
 -   A *setup.py* file in the project root directory that configures a sample CDK application by 
 creating a directory called *hello* under the project root directory. The newly created directory
 contains:
+```
     -   A Python stack class for your app (hello_stack.py) - this is where you code your application
     -   A Python construct for your app
+```
 -   A virtual environment within the project directory (look for .env directory under the project root directory)
 -   A tests directory that contains some priliminary unit testing scripts
     -   Note that you can rename the hello directory and its contants to reflect your desired application name.
