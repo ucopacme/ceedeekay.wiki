@@ -1,4 +1,4 @@
-![](/CDK-notes.md#toc)
+![](sdap/cdk/CDK-notes.md#toc)
 # Table of Contents
 1. ![Preface](CDK-notes.md#preface)
 2. ![Terminology](CDK-notes.md#terminology)
