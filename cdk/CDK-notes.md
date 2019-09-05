@@ -249,7 +249,7 @@ High-Level Workflow to Create an App
 App Lifecycle
 =============
 
-![App Life Cycle](images/AppLifeCycle.png)
+![App Life Cycle Diagram](images/AppLifeCycle.png)
 
 Creating a Python CDK App
 =========================
@@ -265,7 +265,7 @@ name.
     -   Default template is *app*
 
 The initialization process produces a number of artifacts:
-- A *cdk.json* file that contains the correct configuration for the progreamming
+-   A *cdk.json* file that contains the correct configuration for the progreamming
 language you specifiy. This json file tells the CDK Toolkit how to execute your app,
 and it contains the following:
 
@@ -275,10 +275,16 @@ and it contains the following:
 >
 > }
 
-- A virtual environment within the project (.env under app root)
-- A stack for your app
-- A construct for your app
- 
+-   A virtual environment within the project (.env under app root)
+-   A stack for your app
+-   A construct for your app
+3. Activate the virtualenv - make sure you're in the project root directory
+-    source .env/bin/activate 
+4. Install the required dependencies for Python
+-    pip install -r requirements.txt
+5. Synthesize the Cloudformation templates
+-    cdk synth
+
 
 To help better understand the concepts described above, use the [CDK
 Python Workshop](https://cdkworkshop.com/30-python.html).
