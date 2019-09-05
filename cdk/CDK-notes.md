@@ -28,9 +28,7 @@ unit of deployment. Within stacks, you define resources, or other
 contstructs that eventually contain resources.
 
 > Python example:
->
 > Table 1 – Sample stack using 2 resources (SQS queue and SNS topic)
-> ![Sample Stack](images/SampleStack.png)
 ```
 from aws_cdk import (
      aws_iam as iam,
@@ -92,12 +90,31 @@ There are two different levles of constructs:
 > includes constructs that represent all the resources available on AWS.
 >
 > Python example:
->
 > Table 2 – Sample construct
-> ![Sample Construct](images/SampleConstruct.png)
-
-
-
+```
+from aws_cdk import (
+    aws_iam as iam,
+    aws_s3 as s3,
+    core,
+)
+>
+>
+class HelloConstruct(core.Construct):
+>
+    @property
+    def buckets(self):
+        return tuple(self._buckets)
+>
+    def __init__(self, scope: core.Construct, id: str, num_buckets: int) -> None:
+        super().__init__(scope, id)
+        self._buckets = []
+        for i in range(0, num_buckets):
+            self._buckets.append(s3.Bucket(self, f"Bucket-{i}"))
+>    
+    def grant_read(self, principal: iam.IPrincipal):
+        for b in self.buckets:
+            b.grant_read(principal, "*")
+```
 ***Composition (an OOP concept that allows you to reuse code without
 modeling an is-a association as you do by using inheritance)***: Key
 pattern for defining higher-level abstractions through constructs. A
@@ -130,11 +147,21 @@ Stacks extend the
 base class.
 
 > Python example:
-
-Table - Sample app
-
-> ![Sample App](images/SampleApp.png)
-
+> Table - Sample app
+```
+#!/usr/bin/env python3
+>
+from aws_cdk import core
+>
+from hello.hello_stack import MyStack
+>
+>
+app = core.App()
+MyStack(app, "hello-cdk-1", env={'region': 'us-east-2'})
+MyStack(app, "hello-cdk-2", env={'region': 'us-west-2'})
+>
+app.synth()
+```
 
 General Info
 ============
