@@ -176,7 +176,7 @@ General Info
     Python.
 
 -   [AWS Cloud Development Kit Developer
-    Guide](https://docs.aws.amazon.com/cdk/latest/guide/constructs.html).
+    Guide](https://docs.aws.amazon.com/cdk/latest/guide/home.html).
 
 Advantages of using AWS CDK:
 
