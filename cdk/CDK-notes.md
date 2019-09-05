@@ -1,3 +1,4 @@
+# <a name="toc" />
 # Table of Contents
 1. ![Preface](CDK-notes.md#preface)
 2. ![Terminology](CDK-notes.md#terminology)
@@ -159,6 +160,8 @@ MyStack(app, "hello-cdk-1", env={'region': 'us-east-2'})
 MyStack(app, "hello-cdk-2", env={'region': 'us-west-2'})
 >
 app.synth()
+
+[top](#toc)
 
 General Info
 ============
