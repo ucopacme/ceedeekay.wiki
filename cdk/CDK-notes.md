@@ -259,6 +259,10 @@ Creating a Python CDK App
 =========================
 
 1. Make a root directory for your project and change directory to it.
+```
+    mkdir &lt;proj-name&gt
+    cd  &lt;proj-name&gt
+```
 2. Use the cdk init command to create a language-specific project. In general,
 the init command uses a template that creates class and files based on your project
 name.
