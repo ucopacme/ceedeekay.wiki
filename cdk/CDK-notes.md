@@ -4,7 +4,7 @@
 3. ![General Info](CDK-notes.md#general-info)
 4. ![Installing AWS CDK](CDK-notes.md#installing-aws-cdk)
 5. ![High Level Workflow to Create an App](CDK-notes.md#high-level-workflow)
-6. ![App LifeCycle](CDK-notes.md#app-life-cycle)
+6. ![App LifeCycle](#app-life-cycle)
 7. ![Creating a Python CDK App](CDK-notes.md#creating-python-cdk-app)
 8. ![Appendix A](CDK-notes.md#appendix-a)
 9. ![Appendix B: Python alternatives and pip](CDK-notes.md#appendix-b)
@@ -246,6 +246,7 @@ High-Level Workflow to Create an App
 
 5.  Deploy the app (*cdk deploy*)
 
+<a href="#app-life-cycle">App LifeCycle</a>
 App Lifecycle
 =============
 
