@@ -160,7 +160,7 @@ MyStack(app, "hello-cdk-2", env={'region': 'us-west-2'})
 >
 app.synth()
 
-[top](#toc)
+[top](CDK-notes.md#toc)
 
 General Info
 ============
