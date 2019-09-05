@@ -203,7 +203,7 @@ Advantages of using AWS CDK:
 
 The [AWS CDK
 Tool](https://docs.aws.amazon.com/cdk/latest/guide/tools.html) is a
-command line tool for interating with CDK apps.  It enables developers
+command line tool for interacting with CDK apps.  It enables developers
 to synthesize artifacts such as AWS CloudFormation templates, deploy
 stacks to development AWS accounts, and **diff** against a deployed
 stack to understand the impact of a code change.
@@ -219,7 +219,7 @@ services to achieve your goals on AWS.
 Installing AWS CDK
 ==================
 
-As a prerequisite a version of Python greater than 3.5 must be
+As a prerequisite, a version of Python greater than 3.5 must be
 installed.
 
 In Cloud9 terminal, follow the steps below:
@@ -264,8 +264,8 @@ Creating a Python CDK App
     cd  <proj-name>
 ```
 2. Use the *cdk init* command to create a language-specific project. In general,
-the init command uses a template that creates classes and files based on your project's
-name.
+the init command uses a template that creates classes and files as a starting point
+that you can further embellish with your own code based on your requirements.
 ```
     cdk init <app-name> --language python [template]
 ```
@@ -295,7 +295,7 @@ contains:
     -   A Python construct for your app
 ```
 -   A virtual environment within the project directory (look for .env directory under the project root directory)
--   A tests directory that contains some priliminary unit testing scripts
+-   A *tests* directory that contains some priliminary unit testing scripts
     -   Note that you can rename the hello directory and its contants to reflect your desired application name.
 Just be sure to change the *name* variable in the setup.py file to reflect the name you have given your app.
 3. Activate the virtualenv by issuing the following command - make sure you're in the project root directory
@@ -309,6 +309,11 @@ Just be sure to change the *name* variable in the setup.py file to reflect the n
 5. Synthesize (generate) the Cloudformation templates for the CDK app by issuing the following command.
 ```
     cdk synth
+```
+-   The synthesized template is placed in the cdk.out directory within your project by default. To validate
+the template you could change directory to cdk.out and issue the following command:
+```
+    aws cloudformation validate-template --template-body file://<template-name>.json
 ```
 -   To see a list of available cdk commands issue the following in the Cloud9 terminal:
 ```
