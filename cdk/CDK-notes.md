@@ -146,7 +146,7 @@ Stacks extend the
 base class.
 
 > Python example:
-> Table - Sample app
+> Table 3 - Sample app
 >
 #!/usr/bin/env python3
 >
